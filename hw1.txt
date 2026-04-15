@@ -1,0 +1,6 @@
+https://github.com/LeightoncmKeenan/.dotfiles
+
+This assignment showed me what Github was and how to work with it furthur than i did in my Intro into Computing class. I learned how to generate and use SHH keys for guarenteed security for my information. 
+I learned how to create files using the command lines like the README.md and .nanorc which help the configuartion files to work in a Linux terminal. After adding these files, I made a GitHub repository and added my files and pushed them over to GitHub.
+One challege that I faced during this homework was actually downloading and installing GitHub on my Mac because I had to download the developer tools which took a long time. Another challege was just small typos changed everything and made the whole repository seem like it was crashed even though it was just one small error. 
+Overall, this assignment truly added to my little knowledge of how GitHub works and made me more confident in using Github. I can now start a repository, stage changes, push the repository, create files, and more. 
